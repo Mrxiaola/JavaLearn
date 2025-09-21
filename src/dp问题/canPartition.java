@@ -38,7 +38,7 @@ public class canPartition {
 
         int target = sum/2;
 
-        //dp[i]表示nums中存在和为i的子集 对前i个数字 是否存在和为j
+        //dp[i][j] 对前i个数字 是否存在和为j的子集
         boolean[][] dp = new boolean[n][target+1];
         for(int i=0;i<n;i++){
             dp[i][0] = true;
